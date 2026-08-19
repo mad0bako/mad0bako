@@ -38,5 +38,3 @@ CLI + desktop GUI, baseflow separation, configurable detection modes.
 ### Tech
 `Python` · `rasterio` · `GDAL` · `geopandas` · `xarray` · `NumPy` · `pandas` ·
 `TensorFlow` · `QGIS` · `NetCDF` · `Optuna`
-
-📫 **Available for freelance / remote work** — [email или ссылка на Upwork]
